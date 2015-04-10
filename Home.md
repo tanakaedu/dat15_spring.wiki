@@ -1,1 +1,4 @@
-Welcome to the dat15_spring wiki!
+# 専門学校デジタルアーツ東京 2015年度春学期
+
+[講義で利用するソフトウェアのインストール方法](http://am1tanaka.hatenablog.com/entry/2015/04/10/190246)
+
